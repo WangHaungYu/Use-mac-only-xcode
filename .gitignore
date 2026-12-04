@@ -1,3 +1,27 @@
+# 機密(絕對不進 Git)
 .env
+.env.*
+!.env.simple
+*.pem
+*.key
+id_*
+*.p12
+*.cer
+*.mobileprovision
+*.p8
+*.keychain
+known_hosts
+
+# 輸出與記錄
 out/
 build-*.log
+*.log
+*.ipa
+*.xcarchive
+*.tmp
+
+# 作業系統 / 編輯器
+.DS_Store
+*.swp
+.idea/
+.vscode/
