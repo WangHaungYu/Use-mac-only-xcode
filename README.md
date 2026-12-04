@@ -14,8 +14,8 @@
 ```bash
 git clone https://github.com/WangHaungYu/Use-mac-only-xcode.git && cd Use-mac-only-xcode
 cp .env.simple .env      # 填 MAC_SSH=帳號@Mac位置
-./mac-build.sh ~/專案資料夾 --name MyApp
-# 結果:out/MyApp-mac-unsigned.ipa
+./mac-build.sh ~/專案資料夾 --name MyApp [--out 指定資料夾]
+# 結果:out/MyApp-mac-unsigned.ipa(或 --out 指定的資料夾)
 ```
 
 ## 用機器人操作(建議)
